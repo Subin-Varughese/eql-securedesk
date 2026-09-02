@@ -2,13 +2,13 @@ Home Lab — Enterprise IT Infrastructure (In Progress)
 
 Overview
 
-This is a personal home lab project where I'm building a virtualized enterprise IT environment from scratch to develop hands-on systems administration experience beyond coursework. The goal is to replicate the kind of infrastructure used in real corporate environments — Active Directory, Windows Server administration, and cloud integration — and document the process as I go.
+This is a personal home lab project where I'm building a virtualized enterprise IT environment from scratch to develop hands-on systems administration experience beyond coursework. The goal is to replicate the kind of infrastructure used in real corporate environments Active Directory, Windows Server administration, and cloud integration and document the process as I go.
 
 This project is actively in progress. This README is updated as each phase is completed.
 
 Why I'm Building This
 
-I completed a Post-Graduate Certificate in Applied Network Infrastructure & System Administration at Conestoga College (with distinction), which covered Active Directory, Windows Server, Microsoft 365, Intune, Defender for Endpoint, Azure, and related tools in a lab setting. This project is my own self-directed continuation of that — applying the same concepts independently, end-to-end, and documenting it publicly.
+I completed a Post-Graduate Certificate in Applied Network Infrastructure & System Administration at Conestoga College (with distinction), which covered Active Directory, Windows Server, Microsoft 365, Intune, Defender for Endpoint, Azure, and related tools in a lab setting. This project is my own self-directed continuation of that applying the same concepts independently, end-to-end, and documenting it publicly.
 
 Tech Stack / Tools
 
